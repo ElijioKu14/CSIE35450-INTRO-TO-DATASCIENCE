@@ -8,7 +8,7 @@ The highlight is the **final project**, which scrapes and analyzes live Twitch s
 
 ## Final project: Twitch stream analysis
 
-📁 [`final-project-twitch-analysis/`](final-project-twitch-analysis/)
+[`final-project-twitch-analysis/`](final-project-twitch-analysis/)
 
 I scraped the top 30 live streams in each of five popular Twitch categories (150 streams in total) with Selenium. For each stream I collected the title, creator, viewer count, stream language and links. Then I cleaned and analyzed the data and trained classifiers to predict a stream's category.
 
@@ -32,7 +32,7 @@ I scraped the top 30 live streams in each of five popular Twitch categories (150
 
 ## Midterm
 
-📁 [`midterm/`](midterm/)
+[`midterm/`](midterm/)
 
 | Task | What it does |
 |---|---|
@@ -45,7 +45,7 @@ I scraped the top 30 live streams in each of five popular Twitch categories (150
 
 ## Homework
 
-📁 [`homework/`](homework/)
+[`homework/`](homework/)
 
 | Assignment | Topic |
 |---|---|
