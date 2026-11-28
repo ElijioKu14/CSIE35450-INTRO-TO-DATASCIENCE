@@ -1,0 +1,18 @@
+# Browser drivers (download locally; never commit binaries)
+chromedriver*
+*.exe
+
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Secrets
+.env
