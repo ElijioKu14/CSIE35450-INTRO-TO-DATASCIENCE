@@ -1,6 +1,6 @@
 # Introduction to Data Science (CSIE35450)
 
-Coursework from **CSIE35450 Introduction to Data Science** at National Dong Hwa University (NDHU). It covers web scraping with Requests, BeautifulSoup and Selenium, data processing with NumPy and pandas, visualization with Matplotlib, and basic classification with scikit-learn.
+Coursework from **CSIE35450 Introduction to Data Science**. It covers web scraping with Requests, BeautifulSoup and Selenium, data processing with NumPy and pandas, visualization with Matplotlib, and basic classification with scikit-learn.
 
 The highlight is the **final project**, which scrapes and analyzes live Twitch streams.
 
@@ -49,7 +49,7 @@ I scraped the top 30 live streams in each of five popular Twitch categories (150
 
 | Assignment | Topic |
 |---|---|
-| [`hw05-1-ndhu-activities-scraper`](homework/hw05-1-ndhu-activities-scraper.ipynb) | Scrapes NDHU campus activity listings with Requests and BeautifulSoup. |
+| [`hw05-1-campus-activities-scraper`](homework/hw05-1-campus-activities-scraper.ipynb) | Scrapes university campus activity listings with Requests and BeautifulSoup. |
 | [`hw05-2-huggingface-models-scraper`](homework/hw05-2-huggingface-models-scraper.ipynb) | Scrapes model names and update times from the Hugging Face models page. |
 | [`hw09-selenium-weather-scraper`](homework/hw09-selenium-weather-scraper.ipynb) | Collects daily high and low temperatures for Taiwan's counties with Selenium. |
 | [`hw10-numpy-data-processing`](homework/hw10-numpy-data-processing.ipynb) | Data generation, imputation, standardization and masking with NumPy. |
